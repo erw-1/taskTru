@@ -52,6 +52,7 @@ for your system's version if you don't have it installed)
 - .NET 10 SDK for development
 
 ## They talk about it!
+- User sharing a tracing use case on Reddit • 🇬🇧 • [Link](https://www.reddit.com/r/blender/comments/1y2348x/i_think_it_is_more_benefitial_for_krita_user_but/) • About 2.0 
 - Awesome ecosyste.ms • 🇬🇧 • [Link](https://awesome.ecosyste.ms/projects/github.com%2Ferw-1%2Ftasktru) • About 1.0 
 - Softpedia Article • 🇬🇧 • [Link](https://www.softpedia.com/get/Desktop-Enhancements/Other-Desktop-Enhancements/taskTru.shtml) • About 1.0 
 - User recommendation on Reddit • 🇬🇧 • [Link](https://www.reddit.com/r/firefox/comments/1q4bepu/anyway_to_make_pip_click_through/) • About 1.0 
